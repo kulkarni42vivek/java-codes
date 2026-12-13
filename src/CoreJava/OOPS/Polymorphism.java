@@ -30,6 +30,7 @@ public class Polymorphism {
 		System.out.println(calc.add(5, 10));
 		System.out.println(calc.add(5, 10, 15));
 		
+		// Runtime polymorphism
 		Calc cal= new AdvancedCalc();
 		System.out.println(cal.add(56, 10));
 	}

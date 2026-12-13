@@ -1,4 +1,4 @@
-package SolidPrinciples;
+package LLD.SolidPrinciples;
 
 interface PrinterC{
     public void print();

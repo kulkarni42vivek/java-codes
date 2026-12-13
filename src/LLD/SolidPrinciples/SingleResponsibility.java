@@ -1,4 +1,4 @@
-package SolidPrinciples;
+package LLD.SolidPrinciples;
 
 class User{
     public void createUser(){

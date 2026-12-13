@@ -34,6 +34,10 @@ class Test11 implements  interface1 , interface2{
 // java 8 interface
 interface  Value1{
     void method();
+    
+    static void method3() {
+    	System.out.println("method3");
+    }
     default void method2(){
         System.out.println("default method in the interface");
     }
